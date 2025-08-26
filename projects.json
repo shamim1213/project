@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Smart Attendance System",
+    "shortDescription": "Automated attendance using face recognition.",
+    "images": ["images/project1.webp"],
+    "techStack": ["Python", "OpenCV", "Flask"],
+    "demoLink": "https://demo-attendance.com",
+    "repoLink": "https://github.com/username/attendance-system",
+    "longDescription": "A web-based attendance system leveraging facial recognition for secure and efficient attendance tracking. Features real-time detection, admin dashboard, and CSV export."
+  },
+  {
+    "title": "Portfolio Website",
+    "shortDescription": "Personal portfolio with dynamic project showcase.",
+    "images": ["images/project2.webp"],
+    "techStack": ["HTML", "CSS", "JavaScript"],
+    "demoLink": "https://username.github.io/portfolio",
+    "repoLink": "https://github.com/username/portfolio",
+    "longDescription": "A responsive, modern portfolio website built with vanilla JS, featuring smooth animations, dark mode, and dynamic project loading from JSON."
+  },
+  {
+    "title": "Chat App",
+    "shortDescription": "Real-time chat with WebSockets.",
+    "images": ["images/project3.webp"],
+    "techStack": ["Node.js", "Socket.io", "Express"],
+    "demoLink": "https://chatapp-demo.com",
+    "repoLink": "https://github.com/username/chat-app",
+    "longDescription": "A real-time chat application supporting multiple rooms, emojis, and typing indicators. Built with Node.js and Socket.io for seamless communication."
+  },
+  {
+    "title": "Expense Tracker",
+    "shortDescription": "Track expenses and visualize spending.",
+    "images": ["images/project4.webp"],
+    "techStack": ["React", "Chart.js", "CSS"],
+    "demoLink": "https://expensetracker.com",
+    "repoLink": "https://github.com/username/expense-tracker",
+    "longDescription": "A simple expense tracker with interactive charts and persistent storage. Users can add, edit, and delete expenses, and view spending trends."
+  }
+]
